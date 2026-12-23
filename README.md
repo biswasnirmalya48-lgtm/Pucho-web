@@ -82,3 +82,7 @@ api/index.js     Vercel serverless entry
 tests/           Node test files
 scripts/         Local smoke test and mock provider
 ```
+
+## License
+
+MIT License. Copyright (c) 2026 Nirmalya Biswas. See [LICENSE](LICENSE) for the full text.
